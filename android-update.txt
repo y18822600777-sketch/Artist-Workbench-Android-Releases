@@ -1,0 +1,15 @@
+m8We5+xW7aCjqz7mxU4yKPymN4lMHInX++kB5WmT6PyQnXsY/xCkgwMq6Ibq/T+/UF577gyagRfuTplUXRNC2UaHmqAlrcYvPCJawX/h1Dt/nsHhP9oV+2P6HO9TzIQLf7ns3Q5Al37/cp/aqe0dow7abfCLJoEJv6Ba+uVZ59v4jrfA1ZpOFVVhE1dQ9UW1kn3bDlcNf/Rh9XNQnOHQGF6yP/82nWBOeehXWaiKPLVHZm9B5vSNG+f44L2lV+BDWtuT4tZTCjA+Adr8e9127ZzMPWjOobtJchH5pE959VfVU22ZeM7eqGiwSxLlDDL4IZHKTlYk7VzSR3O1KRQMv8ksKaa7kXu8DF09qFga/XNZyLpISZzJxlljaw6K9HS4qjAhrVLx1JjQIDISO8XYNUEmjl0+q1THZvVAxyfytOJglHH6po/vkBUvopADpz7qHRex6Liz4kpEyC4LD93Z74NVTEyPPzZgdRCpOiBK7bywjzNCtM8ZpgYtIyMAtz+7
+studio.artist.desk
+40
+0.4.0
+642205
+c3f4ed9461a7a7d4ef03b9f13c5c53d7604b98cc3db54c769edfd2ef881cb44c
+画师工作台 Android v0.4.0 Public Beta
+
+• 在一个首页查看截稿日历、待办项目、本月收入和待收金额。支持展开月历、顺延项目和查看收款明细。
+• 可设置截稿通知、专注倒计时、深色或浅色外观。
+• 新增首次使用指引、隐私说明和问题反馈。右上角设置可重新打开。
+• 本地账本支持导出备份、预览合并和恢复点。云同步默认关闭，仅限受邀测试。
+• 支持应用内检查更新，优先使用 CNB，失败时尝试 GitHub。下载后校验完整性和签名，安装需你确认。
+
+公开版与旧预览版独立。旧用户请保留原应用，先导出换机备份，在公开版预览核对后再合并。外观、提醒和计时设置不随备份转移。
